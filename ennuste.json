@@ -1,5 +1,5 @@
 {
- "luotu": "2026-12-02T01:53+02:00",
+ "luotu": "2026-12-02T08:10+02:00",
  "lahetetty": "2026-12-02",
  "paiva": "2026-12-02",
  "tyyppi": "iso",
@@ -7,11 +7,11 @@
  "tavallinen_liike_pros": 1.506,
  "todennakoisyys": {
   "30": 0.792,
-  "50": 0.377,
+  "50": 0.38,
   "100": 0.081
  },
  "pienin_stoppi_usd": 17.9,
- "futuurin_hinta": 3623.0,
+ "futuurin_hinta": 3626.8,
  "julkaisut": [],
  "ennuste_virhe": null,
  "kalenteri_virhe": null
