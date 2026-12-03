@@ -1,17 +1,17 @@
 {
- "luotu": "2026-12-02T08:10+02:00",
- "lahetetty": "2026-12-02",
- "paiva": "2026-12-02",
+ "luotu": "2026-12-03T07:02+02:00",
+ "lahetetty": "2026-12-03",
+ "paiva": "2026-12-03",
  "tyyppi": "iso",
- "odotettu_liike_pros": 1.641,
- "tavallinen_liike_pros": 1.506,
+ "odotettu_liike_pros": 1.677,
+ "tavallinen_liike_pros": 1.502,
  "todennakoisyys": {
   "30": 0.792,
-  "50": 0.38,
+  "50": 0.389,
   "100": 0.081
  },
- "pienin_stoppi_usd": 17.9,
- "futuurin_hinta": 3626.8,
+ "pienin_stoppi_usd": 18.2,
+ "futuurin_hinta": 3682.0,
  "julkaisut": [],
  "ennuste_virhe": null,
  "kalenteri_virhe": null
