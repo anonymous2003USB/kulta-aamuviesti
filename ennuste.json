@@ -1,37 +1,18 @@
 {
- "luotu": "2026-12-04T08:10+02:00",
- "lahetetty": "2026-12-04",
- "paiva": "2026-12-04",
+ "luotu": "2026-12-07T08:10+02:00",
+ "lahetetty": "2026-12-07",
+ "paiva": "2026-12-07",
  "tyyppi": "iso",
- "odotettu_liike_pros": 1.763,
- "tavallinen_liike_pros": 1.511,
+ "odotettu_liike_pros": 2.0,
+ "tavallinen_liike_pros": 1.505,
  "todennakoisyys": {
   "30": 0.794,
-  "50": 0.391,
-  "100": 0.081
+  "50": 0.409,
+  "100": 0.096
  },
- "pienin_stoppi_usd": 18.1,
- "futuurin_hinta": 3669.0,
- "julkaisut": [
-  {
-   "klo": "15:30",
-   "nimi": "Average Hourly Earnings m/m",
-   "odotus": "0.3%",
-   "edellinen": "0.4%"
-  },
-  {
-   "klo": "15:30",
-   "nimi": "Non-Farm Employment Change",
-   "odotus": "92K",
-   "edellinen": "165K"
-  },
-  {
-   "klo": "15:30",
-   "nimi": "Unemployment Rate",
-   "odotus": "4.1%",
-   "edellinen": "4.1%"
-  }
- ],
+ "pienin_stoppi_usd": 18.7,
+ "futuurin_hinta": 3780.8,
+ "julkaisut": [],
  "ennuste_virhe": null,
  "kalenteri_virhe": null
 }
