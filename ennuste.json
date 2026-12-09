@@ -1,18 +1,43 @@
 {
- "luotu": "2026-12-08T08:10+02:00",
- "lahetetty": "2026-12-08",
- "paiva": "2026-12-08",
+ "luotu": "2026-12-09T08:10+02:00",
+ "lahetetty": "2026-12-09",
+ "paiva": "2026-12-09",
  "tyyppi": "iso",
- "odotettu_liike_pros": 1.87,
- "tavallinen_liike_pros": 1.511,
+ "odotettu_liike_pros": 1.778,
+ "tavallinen_liike_pros": 1.512,
  "todennakoisyys": {
-  "30": 0.797,
-  "50": 0.409,
+  "30": 0.788,
+  "50": 0.407,
   "100": 0.094
  },
- "pienin_stoppi_usd": 18.7,
- "futuurin_hinta": 3803.2,
- "julkaisut": [],
+ "pienin_stoppi_usd": 18.6,
+ "futuurin_hinta": 3781.2,
+ "julkaisut": [
+  {
+   "klo": "21:00",
+   "nimi": "FOMC Economic Projections",
+   "odotus": "",
+   "edellinen": ""
+  },
+  {
+   "klo": "21:00",
+   "nimi": "FOMC Statement",
+   "odotus": "",
+   "edellinen": ""
+  },
+  {
+   "klo": "21:00",
+   "nimi": "Federal Funds Rate",
+   "odotus": "4.25%",
+   "edellinen": "4.00%"
+  },
+  {
+   "klo": "21:30",
+   "nimi": "FOMC Press Conference",
+   "odotus": "",
+   "edellinen": ""
+  }
+ ],
  "ennuste_virhe": null,
  "kalenteri_virhe": null
 }
