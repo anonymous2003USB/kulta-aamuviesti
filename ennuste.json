@@ -1,41 +1,41 @@
 {
- "luotu": "2026-12-09T08:10+02:00",
- "lahetetty": "2026-12-09",
- "paiva": "2026-12-09",
+ "luotu": "2026-12-10T08:10+02:00",
+ "lahetetty": "2026-12-10",
+ "paiva": "2026-12-10",
  "tyyppi": "iso",
- "odotettu_liike_pros": 1.778,
+ "odotettu_liike_pros": 1.863,
  "tavallinen_liike_pros": 1.512,
  "todennakoisyys": {
-  "30": 0.788,
-  "50": 0.407,
-  "100": 0.094
+  "30": 0.795,
+  "50": 0.411,
+  "100": 0.097
  },
- "pienin_stoppi_usd": 18.6,
- "futuurin_hinta": 3781.2,
+ "pienin_stoppi_usd": 18.7,
+ "futuurin_hinta": 3805.4,
  "julkaisut": [
   {
-   "klo": "21:00",
-   "nimi": "FOMC Economic Projections",
-   "odotus": "",
-   "edellinen": ""
+   "klo": "15:30",
+   "nimi": "CPI m/m",
+   "odotus": "-0.1%",
+   "edellinen": "0.4%"
   },
   {
-   "klo": "21:00",
-   "nimi": "FOMC Statement",
-   "odotus": "",
-   "edellinen": ""
+   "klo": "15:30",
+   "nimi": "CPI y/y",
+   "odotus": "3.7%",
+   "edellinen": "3.7%"
   },
   {
-   "klo": "21:00",
-   "nimi": "Federal Funds Rate",
-   "odotus": "4.25%",
-   "edellinen": "4.00%"
+   "klo": "15:30",
+   "nimi": "Core CPI m/m",
+   "odotus": "0.2%",
+   "edellinen": "0.3%"
   },
   {
-   "klo": "21:30",
-   "nimi": "FOMC Press Conference",
-   "odotus": "",
-   "edellinen": ""
+   "klo": "15:30",
+   "nimi": "Core CPI y/y",
+   "odotus": "2.9%",
+   "edellinen": "2.6%"
   }
  ],
  "ennuste_virhe": null,
