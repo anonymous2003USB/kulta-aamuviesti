@@ -1,43 +1,18 @@
 {
- "luotu": "2026-12-10T08:10+02:00",
- "lahetetty": "2026-12-10",
- "paiva": "2026-12-10",
+ "luotu": "2026-12-11T08:10+02:00",
+ "lahetetty": "2026-12-11",
+ "paiva": "2026-12-11",
  "tyyppi": "iso",
- "odotettu_liike_pros": 1.863,
+ "odotettu_liike_pros": 1.924,
  "tavallinen_liike_pros": 1.512,
  "todennakoisyys": {
-  "30": 0.795,
-  "50": 0.411,
-  "100": 0.097
+  "30": 0.787,
+  "50": 0.397,
+  "100": 0.082
  },
- "pienin_stoppi_usd": 18.7,
- "futuurin_hinta": 3805.4,
- "julkaisut": [
-  {
-   "klo": "15:30",
-   "nimi": "CPI m/m",
-   "odotus": "-0.1%",
-   "edellinen": "0.4%"
-  },
-  {
-   "klo": "15:30",
-   "nimi": "CPI y/y",
-   "odotus": "3.7%",
-   "edellinen": "3.7%"
-  },
-  {
-   "klo": "15:30",
-   "nimi": "Core CPI m/m",
-   "odotus": "0.2%",
-   "edellinen": "0.3%"
-  },
-  {
-   "klo": "15:30",
-   "nimi": "Core CPI y/y",
-   "odotus": "2.9%",
-   "edellinen": "2.6%"
-  }
- ],
+ "pienin_stoppi_usd": 18.1,
+ "futuurin_hinta": 3672.5,
+ "julkaisut": [],
  "ennuste_virhe": null,
  "kalenteri_virhe": null
 }
