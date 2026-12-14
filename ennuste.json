@@ -1,18 +1,31 @@
 {
- "luotu": "2026-12-14T08:10+02:00",
- "lahetetty": "2026-12-14",
- "paiva": "2026-12-14",
+ "luotu": "2026-12-15T00:40+02:00",
+ "lahetetty": "2026-12-15",
+ "paiva": "2026-12-15",
  "tyyppi": "iso",
- "odotettu_liike_pros": 1.934,
+ "odotettu_liike_pros": 1.89,
  "tavallinen_liike_pros": 1.511,
  "todennakoisyys": {
-  "30": 0.795,
-  "50": 0.409,
-  "100": 0.092
+  "30": 0.793,
+  "50": 0.402,
+  "100": 0.08
  },
- "pienin_stoppi_usd": 18.4,
- "futuurin_hinta": 3729.8,
- "julkaisut": [],
+ "pienin_stoppi_usd": 18.2,
+ "futuurin_hinta": 3686.5,
+ "julkaisut": [
+  {
+   "klo": "15:30",
+   "nimi": "Core PPI m/m",
+   "odotus": "0.2%",
+   "edellinen": "0.3%"
+  },
+  {
+   "klo": "15:30",
+   "nimi": "PPI m/m",
+   "odotus": "-0.1%",
+   "edellinen": "0.3%"
+  }
+ ],
  "ennuste_virhe": null,
  "kalenteri_virhe": null
 }
