@@ -1,18 +1,31 @@
 {
- "luotu": "2026-12-22T08:10+02:00",
- "lahetetty": "2026-12-22",
- "paiva": "2026-12-22",
+ "luotu": "2026-12-23T08:10+02:00",
+ "lahetetty": "2026-12-23",
+ "paiva": "2026-12-23",
  "tyyppi": "iso",
- "odotettu_liike_pros": 1.634,
- "tavallinen_liike_pros": 1.518,
+ "odotettu_liike_pros": 1.561,
+ "tavallinen_liike_pros": 1.514,
  "todennakoisyys": {
-  "30": 0.798,
-  "50": 0.39,
+  "30": 0.786,
+  "50": 0.383,
   "100": 0.081
  },
- "pienin_stoppi_usd": 18.0,
- "futuurin_hinta": 3628.3,
- "julkaisut": [],
+ "pienin_stoppi_usd": 17.9,
+ "futuurin_hinta": 3608.4,
+ "julkaisut": [
+  {
+   "klo": "15:30",
+   "nimi": "Core PCE Price Index m/m",
+   "odotus": "0.2%",
+   "edellinen": "0.3%"
+  },
+  {
+   "klo": "15:30",
+   "nimi": "Final GDP q/q",
+   "odotus": "4.3%",
+   "edellinen": "4.3%"
+  }
+ ],
  "ennuste_virhe": null,
  "kalenteri_virhe": null
 }
