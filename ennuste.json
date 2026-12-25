@@ -1,17 +1,17 @@
 {
- "luotu": "2026-12-24T08:10+02:00",
- "lahetetty": "2026-12-24",
+ "luotu": "2026-12-25T08:10+02:00",
+ "lahetetty": "2026-12-25",
  "paiva": "2026-12-24",
  "tyyppi": "rauhallinen",
- "odotettu_liike_pros": 1.492,
- "tavallinen_liike_pros": 1.514,
+ "odotettu_liike_pros": 1.485,
+ "tavallinen_liike_pros": 1.533,
  "todennakoisyys": {
-  "30": 0.659,
-  "50": 0.271,
-  "100": 0.041
+  "30": 0.677,
+  "50": 0.266,
+  "100": 0.044
  },
- "pienin_stoppi_usd": 13.2,
- "futuurin_hinta": 3657.5,
+ "pienin_stoppi_usd": 13.4,
+ "futuurin_hinta": 3644.8,
  "julkaisut": [],
  "ennuste_virhe": null,
  "kalenteri_virhe": null
