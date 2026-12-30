@@ -1,18 +1,25 @@
 {
- "luotu": "2026-12-29T08:10+02:00",
- "lahetetty": "2026-12-29",
- "paiva": "2026-12-29",
+ "luotu": "2026-12-30T08:10+02:00",
+ "lahetetty": "2026-12-30",
+ "paiva": "2026-12-30",
  "tyyppi": "rauhallinen",
- "odotettu_liike_pros": 1.409,
- "tavallinen_liike_pros": 1.514,
+ "odotettu_liike_pros": 1.474,
+ "tavallinen_liike_pros": 1.533,
  "todennakoisyys": {
-  "30": 0.667,
-  "50": 0.244,
-  "100": 0.045
+  "30": 0.665,
+  "50": 0.268,
+  "100": 0.043
  },
- "pienin_stoppi_usd": 13.5,
- "futuurin_hinta": 3627.0,
- "julkaisut": [],
+ "pienin_stoppi_usd": 13.2,
+ "futuurin_hinta": 3575.5,
+ "julkaisut": [
+  {
+   "klo": "21:00",
+   "nimi": "FOMC Meeting Minutes",
+   "odotus": "",
+   "edellinen": ""
+  }
+ ],
  "ennuste_virhe": null,
  "kalenteri_virhe": null
 }
