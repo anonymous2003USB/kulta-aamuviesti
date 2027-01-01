@@ -1,17 +1,17 @@
 {
- "luotu": "2026-12-31T08:10+02:00",
- "lahetetty": "2026-12-31",
- "paiva": "2026-12-31",
+ "luotu": "2027-01-01T08:10+02:00",
+ "lahetetty": "2027-01-01",
+ "paiva": "2027-01-01",
  "tyyppi": "rauhallinen",
- "odotettu_liike_pros": 1.473,
+ "odotettu_liike_pros": 1.397,
  "tavallinen_liike_pros": 1.533,
  "todennakoisyys": {
-  "30": 0.667,
-  "50": 0.273,
+  "30": 0.663,
+  "50": 0.271,
   "100": 0.042
  },
- "pienin_stoppi_usd": 13.3,
- "futuurin_hinta": 3588.0,
+ "pienin_stoppi_usd": 13.4,
+ "futuurin_hinta": 3588.9,
  "julkaisut": [],
  "ennuste_virhe": null,
  "kalenteri_virhe": null
